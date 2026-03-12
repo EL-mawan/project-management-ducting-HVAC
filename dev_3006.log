@@ -1,0 +1,1196 @@
+▲ Next.js 16.1.3 (Turbopack)
+- Local:         http://localhost:3006
+- Network:       http://10.125.111.106:3006
+- Environments: .env
+
+✓ Starting...
+✓ Ready in 4.7s
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+○ Compiling / ...
+ GET / 200 in 9.3s (compile: 8.9s, proxy.ts: 132ms, render: 341ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 186ms (compile: 4ms, proxy.ts: 26ms, render: 156ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 53ms (compile: 4ms, proxy.ts: 10ms, render: 39ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 199ms (compile: 5ms, proxy.ts: 15ms, render: 178ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 45ms (compile: 3ms, proxy.ts: 12ms, render: 30ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 84ms (compile: 16ms, proxy.ts: 16ms, render: 52ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/session'
+}
+ GET /api/auth/session 500 in 3.7s (compile: 3.4s, render: 258ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/_log'
+}
+ POST /api/auth/_log 500 in 101ms (compile: 35ms, render: 66ms)
+✓ Compiled in 507ms
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 126ms (compile: 58ms, proxy.ts: 15ms, render: 54ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 150ms (compile: 15ms, proxy.ts: 96ms, render: 40ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 142ms (compile: 12ms, proxy.ts: 81ms, render: 49ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 111ms (compile: 4ms, proxy.ts: 88ms, render: 19ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 34ms (compile: 3ms, proxy.ts: 11ms, render: 20ms)
+ GET / 200 in 220ms (compile: 3ms, proxy.ts: 6ms, render: 211ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/session'
+}
+ GET /api/auth/session 500 in 157ms (compile: 78ms, render: 79ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 159ms (compile: 12ms, proxy.ts: 120ms, render: 27ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/_log'
+}
+ POST /api/auth/_log 500 in 146ms (compile: 87ms, render: 58ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 232ms (compile: 61ms, proxy.ts: 84ms, render: 87ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 42ms (compile: 3ms, proxy.ts: 14ms, render: 25ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 86ms (compile: 9ms, proxy.ts: 56ms, render: 20ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 33ms (compile: 1912µs, proxy.ts: 8ms, render: 22ms)
+ GET / 200 in 82ms (compile: 2ms, proxy.ts: 3ms, render: 77ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/session'
+}
+ GET /api/auth/session 500 in 104ms (compile: 41ms, render: 63ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 112ms (compile: 13ms, proxy.ts: 75ms, render: 23ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/_log'
+}
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST /api/auth/_log 500 in 166ms (compile: 88ms, render: 77ms)
+ POST / 500 in 186ms (compile: 72ms, proxy.ts: 87ms, render: 27ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 103ms (compile: 10ms, proxy.ts: 69ms, render: 23ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 34ms (compile: 3ms, proxy.ts: 9ms, render: 22ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 90ms (compile: 9ms, proxy.ts: 58ms, render: 23ms)
+✓ Compiled in 478ms
+⨯ ReferenceError: LogOut is not defined
+    at HVACProjectManagement (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/page.tsx:458:18)
+  456 |                 title="Secure Sign Out"
+  457 |               >
+> 458 |                 <LogOut className="h-4 w-4" />
+      |                  ^
+  459 |               </button>
+  460 |             </div>
+  461 |           </div> {
+  digest: '3040860195'
+}
+ GET / 500 in 230ms (compile: 92ms, proxy.ts: 3ms, render: 135ms)
+ GET / 200 in 569ms (compile: 316ms, proxy.ts: 27ms, render: 227ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/session'
+}
+ GET /api/auth/session 500 in 720ms (compile: 394ms, render: 325ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 1004ms (compile: 17ms, proxy.ts: 683ms, render: 304ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/_log'
+}
+ POST /api/auth/_log 500 in 302ms (compile: 189ms, render: 113ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 230ms (compile: 26ms, proxy.ts: 188ms, render: 17ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 39ms (compile: 3ms, proxy.ts: 13ms, render: 23ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 33ms (compile: 2ms, proxy.ts: 8ms, render: 22ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 23ms (compile: 2ms, proxy.ts: 8ms, render: 13ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/csrf'
+}
+ GET /api/auth/csrf 500 in 103ms (compile: 30ms, render: 73ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/_log'
+}
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/signout'
+}
+ POST /api/auth/_log 500 in 190ms (compile: 39ms, render: 151ms)
+ POST /api/auth/signout 500 in 189ms (compile: 114ms, render: 76ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/csrf'
+}
+ GET /api/auth/csrf 500 in 99ms (compile: 29ms, render: 70ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/_log'
+}
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/signout'
+}
+ POST /api/auth/_log 500 in 189ms (compile: 39ms, render: 150ms)
+ POST /api/auth/signout 500 in 188ms (compile: 117ms, render: 71ms)
+✓ Finished filesystem cache database compaction in 10.9s
+✓ Compiled in 588ms
+✓ Compiled in 478ms
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/session'
+}
+ GET /api/auth/session 500 in 178ms (compile: 71ms, render: 108ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/_log'
+}
+ POST / 500 in 457ms (compile: 28ms, proxy.ts: 74ms, render: 355ms)
+ POST /api/auth/_log 500 in 460ms (compile: 161ms, render: 299ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 242ms (compile: 5ms, proxy.ts: 136ms, render: 101ms)
+ GET / 200 in 1061ms (compile: 9ms, proxy.ts: 74ms, render: 977ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/session'
+}
+ GET /api/auth/session 500 in 109ms (compile: 39ms, render: 70ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 186ms (compile: 13ms, proxy.ts: 75ms, render: 99ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/_log'
+}
+ POST /api/auth/_log 500 in 199ms (compile: 115ms, render: 84ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 219ms (compile: 87ms, proxy.ts: 112ms, render: 20ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 42ms (compile: 3ms, proxy.ts: 9ms, render: 29ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 110ms (compile: 3ms, proxy.ts: 82ms, render: 25ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 111ms (compile: 10ms, proxy.ts: 74ms, render: 27ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/csrf'
+}
+ GET /api/auth/csrf 500 in 119ms (compile: 37ms, render: 82ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/_log'
+}
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/signout'
+}
+ POST /api/auth/_log 500 in 204ms (compile: 36ms, render: 168ms)
+ POST /api/auth/signout 500 in 203ms (compile: 121ms, render: 82ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/csrf'
+}
+ GET /api/auth/csrf 500 in 102ms (compile: 40ms, render: 62ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/_log'
+}
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/signout'
+}
+ POST /api/auth/_log 500 in 161ms (compile: 44ms, render: 117ms)
+ POST /api/auth/signout 500 in 160ms (compile: 102ms, render: 59ms)
+✓ Compiled in 606ms
+⨯ ReferenceError: motion is not defined
+    at <anonymous> (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/page.tsx:327:43)
+    at map (null)
+    at HVACProjectManagement (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/page.tsx:318:19)
+  325 |                     <Icon className={cn("h-4 w-4 transition-all duration-300 group-hover:rotate-6", activeTab === id ? "text-primary scale-110" : "text-white/30")} />
+  326 |                     <span>{label}</span>
+> 327 |                     {activeTab === id && <motion.span layoutId="activeTabSide" className="absolute right-4 w-1 h-4 rounded-full bg-primary" />}
+      |                                           ^
+  328 |                   </button>
+  329 |                 ))}
+  330 |               </div> {
+  digest: '2057232631'
+}
+ GET / 500 in 438ms (compile: 78ms, proxy.ts: 11ms, render: 349ms)
+⨯ ReferenceError: motion is not defined
+    at <anonymous> (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/page.tsx:327:43)
+    at map (null)
+    at HVACProjectManagement (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/page.tsx:318:19)
+  325 |                     <Icon className={cn("h-4 w-4 transition-all duration-300 group-hover:rotate-6", activeTab === id ? "text-primary scale-110" : "text-white/30")} />
+  326 |                     <span>{label}</span>
+> 327 |                     {activeTab === id && <motion.span layoutId="activeTabSide" className="absolute right-4 w-1 h-4 rounded-full bg-primary" />}
+      |                                           ^
+  328 |                   </button>
+  329 |                 ))}
+  330 |               </div> {
+  digest: '2057232631'
+}
+ GET / 500 in 73ms (compile: 3ms, proxy.ts: 5ms, render: 65ms)
+ GET / 200 in 652ms (compile: 346ms, proxy.ts: 37ms, render: 270ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/session'
+}
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ GET /api/auth/session 500 in 175ms (compile: 74ms, render: 101ms)
+ POST / 500 in 190ms (compile: 93ms, proxy.ts: 63ms, render: 34ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/_log'
+}
+ POST / 500 in 274ms (compile: 16ms, proxy.ts: 139ms, render: 119ms)
+ POST /api/auth/_log 500 in 190ms (compile: 49ms, render: 141ms)
+✓ Compiled in 553ms
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 108ms (compile: 67ms, proxy.ts: 5ms, render: 36ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 35ms (compile: 4ms, proxy.ts: 4ms, render: 27ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 34ms (compile: 5ms, proxy.ts: 5ms, render: 24ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 66ms (compile: 6ms, proxy.ts: 5ms, render: 55ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 131ms (compile: 14ms, proxy.ts: 97ms, render: 21ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 34ms (compile: 5ms, proxy.ts: 13ms, render: 16ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 34ms (compile: 4ms, proxy.ts: 3ms, render: 27ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/ssr/[root-of-the-server]__ce918bf2._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/actions/hvac-actions.ts:3:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/.next-internal/server/app/page/actions.js%20%28server%20actions%20loader%29:1:1)
+    at module evaluation (.next/dev/server/chunks/ssr/_00582a43._.js:375:371)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  digest: '1236458515'
+}
+ POST / 500 in 21ms (compile: 4ms, proxy.ts: 3ms, render: 14ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/csrf'
+}
+ GET /api/auth/csrf 500 in 102ms (compile: 31ms, render: 71ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/_log'
+}
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/signout'
+}
+ POST /api/auth/signout 500 in 185ms (compile: 42ms, render: 143ms)
+ POST /api/auth/_log 500 in 186ms (compile: 114ms, render: 72ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/csrf'
+}
+ GET /api/auth/csrf 500 in 101ms (compile: 28ms, render: 73ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/_log'
+}
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/signout'
+}
+ POST /api/auth/_log 500 in 186ms (compile: 35ms, render: 151ms)
+ POST /api/auth/signout 500 in 185ms (compile: 105ms, render: 80ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/csrf'
+}
+ GET /api/auth/csrf 500 in 106ms (compile: 27ms, render: 79ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/_log'
+}
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/signout'
+}
+ POST /api/auth/_log 500 in 181ms (compile: 41ms, render: 140ms)
+ POST /api/auth/signout 500 in 181ms (compile: 111ms, render: 69ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/csrf'
+}
+ GET /api/auth/csrf 500 in 99ms (compile: 26ms, render: 73ms)
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/_log'
+}
+⨯ Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: ResolveMessage: Cannot find module '@prisma/client-2c3a283f134fdcb6' from '/home/arwan/Gambar/project management ducting HVAC/.next/dev/server/chunks/[root-of-the-server]__08681efc._.js'
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/lib/db.ts:1:1)
+    at module evaluation (file:/home/arwan/Gambar/project%20management%20ducting%20HVAC/src/app/api/auth/%5B...nextauth%5D/route.ts:3:1)
+    at <anonymous> (.next/dev/server/app/api/auth/[...nextauth]/route.js:9:3)
+    at anonymous (null)
+    at processTicksAndRejections (null)
+> 1 | import { PrismaClient } from '@prisma/client'
+    | ^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as {
+  4 |   prisma: PrismaClient | undefined {
+  page: '/api/auth/signout'
+}
+ POST /api/auth/_log 500 in 182ms (compile: 41ms, render: 141ms)
+ POST /api/auth/signout 500 in 182ms (compile: 112ms, render: 69ms)

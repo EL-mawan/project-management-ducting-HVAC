@@ -1,0 +1,268 @@
+// HVAC Ducting Project Management System - Database Schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// ============================================
+// User & Authentication (RBAC)
+// ============================================
+
+enum UserRole {
+  ADMIN
+  PROJECT_MANAGER
+  INSPECTOR
+  FABRICATOR
+  INSTALLER
+  VIEWER
+}
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  name      String
+  password  String
+  role      UserRole @default(VIEWER)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  projects       Project[]       @relation("ProjectManager")
+  inspections    Inspection[]
+  ncrsRaised     NCR[]           @relation("NCRRaisedBy")
+
+  @@map("users")
+}
+
+// ============================================
+// Project Management
+// ============================================
+
+enum ProjectStatus {
+  PLANNING
+  ONGOING
+  COMPLETED
+  ON_HOLD
+}
+
+model Project {
+  id           String        @id @default(cuid())
+  name         String
+  clientName   String
+  location     String
+  startDate    DateTime
+  deadline     DateTime
+  status       ProjectStatus @default(PLANNING)
+  description  String?
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+
+  // Relations
+  managerId    String?
+  manager      User?         @relation("ProjectManager", fields: [managerId], references: [id])
+  ducting      Ducting[]
+  welding      WeldingRecord[]
+  inspections  Inspection[]
+  ncrs         NCR[]
+  documents    Document[]
+
+  @@map("projects")
+}
+
+// ============================================
+// Ducting Data Management
+// ============================================
+
+enum MaterialType {
+  GI
+  STAINLESS_STEEL
+  ALUMINUM
+  GALVANIZED_IRON
+  PRE_INSULATED
+}
+
+model Ducting {
+  id              String        @id @default(cuid())
+  tagNumber       String        @unique
+  width           Float         // mm
+  height          Float         // mm
+  length          Float         // mm
+  area            String        // Battery Room, Switchgear Room, AHU Room, etc.
+  materialType    MaterialType
+  insulationType  String?
+  fabricationDate DateTime?
+  installationDate DateTime?
+  status          String        @default("Pending") // Pending, Fabricated, Installed
+  notes           String?
+
+  // Relations
+  projectId       String
+  project         Project       @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  weldingRecords  WeldingRecord[]
+  inspections     Inspection[]
+
+  @@map("ducting")
+}
+
+// ============================================
+// Welding & Joint Records
+// ============================================
+
+enum WeldingType {
+  MIG
+  TIG
+  STICK
+  FLUX_CORE
+  SPOT
+}
+
+enum WeldingInspectionStatus {
+  PENDING
+  PASSED
+  FAILED
+  REWORK_REQUIRED
+}
+
+model WeldingRecord {
+  id                    String                   @id @default(cuid())
+  numberOfJoints        Int
+  weldingType           WeldingType
+  welderName            String
+  welderId              String?
+  inspectionStatus      WeldingInspectionStatus  @default(PENDING)
+  weldingMapPath        String?                  // File path to PDF/drawing
+  inspectionDate        DateTime?
+  inspectorName         String?
+  notes                 String?
+  createdAt             DateTime                 @default(now())
+  updatedAt             DateTime                 @updatedAt
+
+  // Relations
+  ductingId             String
+  ducting               Ducting                  @relation(fields: [ductingId], references: [id], onDelete: Cascade)
+  projectId             String
+  project               Project                  @relation(fields: [projectId], references: [id], onDelete: Cascade)
+
+  @@map("welding_records")
+}
+
+// ============================================
+// Inspection & QC Module
+// ============================================
+
+enum InspectionType {
+  VISUAL
+  DIMENSIONAL
+  LEAKAGE
+  INSULATION
+  WELDING
+}
+
+enum InspectionResult {
+  PASS
+  FAIL
+  CONDITIONAL_PASS
+}
+
+model Inspection {
+  id                String           @id @default(cuid())
+  inspectionType    InspectionType
+  inspectionDate    DateTime         @default(now())
+  result            InspectionResult
+  inspectorName     String
+  checklistItems    String           // JSON string of checklist items and results
+  remarks           String?
+  photoPaths        String           // JSON array of photo file paths
+  temperature       Float?           // Testing temperature (°C)
+  pressure          Float?           // Testing pressure (Pa)
+  leakageRate       Float?           // m³/h
+  createdAt         DateTime         @default(now())
+  updatedAt         DateTime         @updatedAt
+
+  // Relations
+  ductingId         String?
+  ducting           Ducting?         @relation(fields: [ductingId], references: [id], onDelete: SetNull)
+  projectId         String
+  project           Project          @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  inspectorId       String?
+  inspector         User?            @relation(fields: [inspectorId], references: [id])
+
+  @@map("inspections")
+}
+
+// ============================================
+// NCR (Non-Conformance Report) Management
+// ============================================
+
+enum NCRStatus {
+  OPEN
+  UNDER_REVIEW
+  IN_PROGRESS
+  CLOSED
+}
+
+model NCR {
+  id                String    @id @default(cuid())
+  ncrNumber         String    @unique
+  description       String
+  rootCause         String
+  correctiveAction  String
+  responsiblePerson String
+  status            NCRStatus @default(OPEN)
+  priority          String    @default("Medium") // Low, Medium, High, Critical
+  raisedDate        DateTime  @default(now())
+  closedDate        DateTime?
+  raisedBy          String?
+  verifiedBy        String?
+  notes             String?
+
+  // Relations
+  projectId         String
+  project           Project   @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  raisedById        String?
+  raisedByUser      User?     @relation("NCRRaisedBy", fields: [raisedById], references: [id])
+
+  @@map("ncrs")
+}
+
+// ============================================
+// Document Management
+// ============================================
+
+enum DocumentType {
+  DRAWING_DWG
+  DRAWING_PDF
+  WELDING_MAP
+  INSPECTION_REPORT
+  METHOD_STATEMENT
+  ITP
+  CERTIFICATE
+  PHOTO
+  OTHER
+}
+
+model Document {
+  id            String        @id @default(cuid())
+  title         String
+  fileName      String
+  filePath      String
+  fileSize      Int           // in bytes
+  fileType      String        // MIME type
+  documentType  DocumentType
+  version       String        @default("1.0")
+  uploadedBy    String?
+  description   String?
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+
+  // Relations
+  projectId     String
+  project       Project       @relation(fields: [projectId], references: [id], onDelete: Cascade)
+
+  @@map("documents")
+}
